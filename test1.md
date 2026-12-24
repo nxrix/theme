@@ -1,5 +1,5 @@
 ---
 layout: notebook
-title: Hypercomplex
-notebook: "@nxrix/hypercomplex"
+title: "P-Adic Fractals"
+notebook: "@nxrix/p-adic-fractals"
 ---
