@@ -4,15 +4,26 @@
   <div>
     <div>
       <div>Social</div>
-      <a href="https://t.me/nxrix" target="_blank">Telegram</a>
-      <a href="https://x.com/nxrixwastaken" target="_blank">X</a>
-      <a href="https://bsky.app/profile/nxrix.bsky.social" target="_blank">Bluesky</a>
+      <div>
+        <div>
+          <a href="https://t.me/nxrix" target="_blank">Telegram</a>
+          <a href="https://x.com/nxrixwastaken" target="_blank">X</a>
+          <a href="https://bsky.app/profile/nxrix.bsky.social" target="_blank">Bluesky</a>
+        </div>
+        <div>
+          <a href="https://www.instagram.com/nxrixwastaken/" target="_blank">Instagram</a>
+        </div>
+      </div>
     </div>
     <div>
       <div>Explore</div>
-      <a href="https://observablehq.com/@nxrix" target="_blank">Observable</a>
-      <a href="https://www.shadertoy.com/user/nxrix" target="_blank">Shadertoy</a>
-      <a href="https://www.lexaloffle.com/bbs/?uid=54271" target="_blank">Lexaloffle</a>
+      <div>
+        <div>
+          <a href="https://observablehq.com/@nxrix" target="_blank">Observable</a>
+          <a href="https://www.shadertoy.com/user/nxrix" target="_blank">Shadertoy</a>
+          <a href="https://www.lexaloffle.com/bbs/?uid=54271" target="_blank">Lexaloffle</a>
+        </div>
+      </div>
     </div>
   </div>
   <style>
@@ -33,15 +44,28 @@
       gap: 4px;
     }
     
-    footer > div:first-child > div > div {
+    footer > div:first-child > div > div:first-child {
       font-weight: 600;
     }
-    
-    footer > div:first-child > div > a {
+
+    footer > div:first-child > div > div:last-child {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 24px;
+    }
+
+    footer > div:first-child > div > div:last-child > div {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    footer > div:first-child > div a {
       color: var(--theme-foreground-alt) !important;
       text-decoration: none !important;
     }
-    footer > div:first-child > div > a:hover {
+
+    footer > div:first-child > div a:hover {
       color: var(--theme-foreground-focus) !important;
     }
   </style>
